@@ -6,4 +6,6 @@ Matt D. Smith's article on interaction with forms in mobile environments is at t
 
 It allows you to generate floating labels that are associated with your form objects. The purpose of these labels is to be displayed according to the object receiving the focus. AJUI Floating Label is provided with a lab application to introduce you to the functionalities of the component.
 
+![](https://github.com/AJARProject/AJUI_FloatingLabel/blob/master/wikiMedia/FloatingLabel_example.png)
+
 
