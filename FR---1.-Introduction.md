@@ -1,4 +1,4 @@
-# Qu’est-ce que AJUI Floating Label
+# Qu’est-ce que AJUI Floating Label ?
 
 AJUI Floating Label est un composant développé dans la version 17 du langage 4D. Son utilisation est destinée aux développeurs 4D. 
 
